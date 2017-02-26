@@ -26,7 +26,7 @@ Officially: "Mutexes are typically used to serialise access to a section of re-e
 (A mutex is really a semaphore with value 1.)
 
 
-## .Net clases
+## .Net classes
 
 **Semaphore** Limits the number of threads that can access a resource or pool of resources concurrently.
 
