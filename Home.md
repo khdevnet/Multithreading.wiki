@@ -14,7 +14,7 @@ deadlock - is always preferable to a livelock, because a livelock wastes both CP
 
 There are two kinds of primitive constructs: 
 <ul>
-  <li>1. user-mode 
+  <li><b>1. user-mode </b>
    <ul>
      <li> Pros:
 	  <ul>
@@ -29,7 +29,7 @@ There are two kinds of primitive constructs:
      </li>
   </ul>
   </li>
-<li>2. kernel-mode 
+<li><b> 2. kernel-mode </b>
     <ul>
       <li> Pros:
        <ul>
