@@ -7,3 +7,8 @@
   * A thread can block on a kernel-mode construct specifying a timeout value; if the thread can’t have access to the resource it wants in the specified amount of time, then the thread is unblocked and can perform other tasks.
 * Cons:
   * they are slower because they use the operating system kernel(Having threads transition from user mode to kernel mode and back incurs a big performance hit).
+
+## Kernel Objects
+Thread, Process, Job, File, Console input, Mutex, Semaphores, Timers, Events
+
+### Semaphores
