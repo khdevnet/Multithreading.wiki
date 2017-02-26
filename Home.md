@@ -1,8 +1,8 @@
 Primitive Thread Synchronization Constructs
 
 There are two kinds of primitive constructs: 
-<p>
-1. user-mode </p>
+<p><strong>
+1. user-mode </strong></p>
    Pros:
 
 they are significantly faster because they use special CPU instructions to coordinate threads.
