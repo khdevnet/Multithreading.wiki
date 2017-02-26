@@ -1,5 +1,3 @@
-# Kernel mode synchronization
-
 * Pros:
   * When a kernel-mode construct detects contention on a resource, Windows blocks the losing thread so that it is not spinning on a CPU, wasting processor resources.
   * can synchronize native and managed threads with each other.
