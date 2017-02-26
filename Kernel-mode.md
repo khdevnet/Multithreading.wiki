@@ -26,8 +26,8 @@ Officially: "Mutexes are typically used to serialise access to a section of re-e
 (A mutex is really a semaphore with value 1.)
 
 
-## .Net Synchronization objects
+## .Net clases
 
-**Semaphore class** Limits the number of threads that can access a resource or pool of resources concurrently.
+**Semaphore** Limits the number of threads that can access a resource or pool of resources concurrently.
 
-**Mutex class** to provide exclusive access to a resource. The Mutex class uses more system resources than the Monitor class, but it can be marshaled across application domain boundaries, it can be used with multiple waits, and it can be used to synchronize threads in different processes
+**Mutex** to provide exclusive access to a resource. The Mutex class uses more system resources than the Monitor class, but it can be marshaled across application domain boundaries, it can be used with multiple waits, and it can be used to synchronize threads in different processes
