@@ -4,7 +4,7 @@ used to prevent corruption when multiple threads access shared data at the same 
 
 <p>
 <ul>
-  <li> <b>critical section </b> - its part of the program where the shared resource is accessed by several treads but only one thread can make changes in this area.</li>
+  <li> <b>critical section </b> - its part of the program where the shared resource is accessed by several treads but only one thread can make changes in this area at same time.</li>
   <li> <b>livelock</b> - if thread blocking using a user-mode construct and the thread is running on a CPU forever; </li>
   <li> <b>deadlock</b> - if thread blocking using a kernel-mode construct, the thread is blocked forever.</li>
 </ul>
