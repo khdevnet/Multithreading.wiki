@@ -1,11 +1,10 @@
 # **Thread synchronization** 
 used to prevent corruption when multiple threads access shared data at the same time
-<p>
-In concurrent programming, concurrent accesses to shared resources can lead to unexpected or erroneous behavior, so parts of the program where the shared resource is accessed is protected. This protected section is the <b>critical section </b> or critical region. It cannot be executed by more than one process
-</p>
+
 
 <p>
 <ul>
+  <li> <b>critical section </b> - its part of the program where the shared resource is accessed by several treads but only one thread can make changes in this area.</li>
   <li> <b>livelock</b> - if thread blocking using a user-mode construct and the thread is running on a CPU forever; </li>
   <li> <b>deadlock</b> - if thread blocking using a kernel-mode construct, the thread is blocked forever.</li>
 </ul>
